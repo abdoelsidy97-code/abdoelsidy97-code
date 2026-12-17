@@ -1,7 +1,20 @@
 ## Hi there 👋
 
 <!--## 📊 GitHub Statistics
+## 🚀 Featured Projects
 
+### 🏥 Tabibi – طبيبي
+A modern Arabic doctor appointment booking platform.
+
+- 🔹 Find doctors by specialty.
+- 🔹 Browse doctor profiles.
+- 🔹 Book medical appointments.
+- 🔹 User authentication and admin dashboard.
+- 🔹 Built with HTML, CSS, JavaScript and Supabase.
+
+🌐 **[Live Demo](https://abdoelsidy97-code.github.io/Tabibi/)**
+
+💻 **[Source Code](https://github.com/abdoelsidy97-code/Tabibi)**
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=abdoelsidy97-code&show_icons=true&theme=tokyonight)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=abdoelsidy97-code&layout=compact&theme=tokyonight)
