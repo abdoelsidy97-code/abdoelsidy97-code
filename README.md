@@ -1,6 +1,17 @@
 ## Hi there 👋
 
-<!--
+<!--## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=abdoelsidy97-code&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=abdoelsidy97-code&layout=compact&theme=tokyonight)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=abdoelsidy97-code&theme=tokyonight)
+
+---
+
+### 💡 My Goal
+To become a professional software developer and build applications that make people's lives easier.
 **abdoelsidy97-code/abdoelsidy97-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
